@@ -194,6 +194,7 @@ private:
     qint64 m_clipUntil = 0, m_peakUntil = 0, m_signalAt = 0;
     double m_duration = 0, m_level = -60, m_peak = -60, m_pendingPeak = 0, m_fps = 30;
     bool m_cameraHealthy = false, m_audioHealthy = false, m_dialogOpen = false;
+    bool m_lastClipping = false, m_lastSignal = true;
     bool m_mirror = true;
     bool m_autoExposure = true;
     int m_exposureBrightness = 65;
